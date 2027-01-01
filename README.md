@@ -59,9 +59,3 @@ Building intelligent systems, high-performance engines, and real-time data solut
 
 ---
 
-## 📊 GitHub Metrics
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=wachiraw1tch&show_icons=true&theme=transparent" alt="GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wachiraw1tch&layout=compact&theme=transparent" alt="Top Langs" height="150" />
-</p>
