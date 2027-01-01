@@ -1,11 +1,11 @@
 # Hi, I'm Wachirawit 👋
 
 ### Computer Engineering & Data Engineering Student | Software & AI Enthusiast
-📍 Computer Engineering & Digital Technology (CEDT), Chulalongkorn University (หรือระบุสถาบัน/เป้าหมายของคุณ)
+📍 Computer Engineering & Digital Technology (CEDT), Chulalongkorn University 
 Building intelligent systems, high-performance engines, and real-time data solutions.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-wachiraw1tch.github.io-007acc?style=for-the-badge&logo=Web)](https://wachiraw1tch.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-wachiraw1tch-181717?style=for-the-badge&logo=github)](https://github.com/wachiraw1tch)
+[![GitHub](https://img.shields.io/badge/GitHub-wachirawitch-181717?style=for-the-badge&logo=github)](https://github.com/wachiraw1tch)
 [![Email](https://img.shields.io/badge/Email-wachiraw1tch1919%40email.com-EA4335?style=for-the-badge&logo=gmail)](mailto:your-email@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Wachirawit-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/your-linkedin)
 
